@@ -1,0 +1,6 @@
+{
+  "name": "Hassan Tips",
+  "description": "Premium football prediction marketplace featuring Standard, VIP, and Epic 2-for-1 bundle tips with verified track records, odds analysis, and instant unlocks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
